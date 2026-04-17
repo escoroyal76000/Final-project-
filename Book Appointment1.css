@@ -1,0 +1,31 @@
+body {
+    background-color: rgb(33, 50, 131);
+    color: rgb(241, 234, 234);
+}
+/* header will just apply to the section with the title */
+header{
+    text-align: center;
+}
+
+nav{height: 600px;
+    width: 200px;
+    float: left;
+    padding: 5px;
+    line-height: 30px;
+}
+
+
+#wayvernImage{
+    position:relative;
+    left:px;
+    top:px;
+
+    
+    
+}
+
+footer{
+    text-align: center;
+    margin-right: 200px;
+}
+
